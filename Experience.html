@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mok Samrith Rithisac - Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght=700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables (Consistent with index.html) */
+        :root {
+            --primary-color: #3f51b5; /* A deep blue for accents */
+            --secondary-color: #ff9800; /* An orange for highlights */
+            --text-color: #333; /* Dark gray for main text */
+            --light-text-color: #666; /* Lighter gray for secondary text */
+            --background-light: #f4f7f6; /* Light, clean background */
+            --border-color: #e0e0e0; /* Light gray for borders */
+            --shadow-color: rgba(0, 0, 0, 0.1);
+            --hr-color: #bbb; /* Slightly lighter hr for softer look */
+            --dark-overlay: rgba(0, 0, 0, 0.6); /* For text readability over background image */
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #fff; /* White text for contrast against dark background */
+            background-image: url('teacher.webp'); /* Use your image path */
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            position: relative; /* Needed for overlay */
+            overflow-x: hidden; /* Prevent horizontal scroll from transform */
+        }
+
+        body::before { /* Dark overlay for better text readability */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--dark-overlay);
+            z-index: 1;
+        }
+
+        .container {
+            position: relative; /* Bring container above pseudo-element */
+            z-index: 2;
+            background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent white for content box */
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px var(--shadow-color);
+            max-width: 800px;
+            width: 100%;
+            box-sizing: border-box;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInSlideUp 1s forwards ease-out;
+        }
+
+        @keyframes fadeInSlideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: rgba(255, 255, 255, 0.5); /* Lighter hr for dark background */
+            margin: 20px 0;
+            opacity: 0.7;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--secondary-color); /* Use orange for contrast */
+            margin-top: 0;
+            margin-bottom: 25px;
+            text-align: left;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding-bottom: 5px;
+            animation: textFadeIn 1.5s forwards ease-out;
+        }
+
+        h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 70px;
+            height: 4px;
+            background-color: var(--primary-color); /* Blue underline for contrast */
+            border-radius: 2px;
+        }
+
+        @keyframes textFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .section-list p {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            border-left: 3px solid var(--primary-color); /* Blue border */
+            transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+            border-radius: 3px;
+        }
+
+        .section-list p:hover {
+            transform: translateX(5px);
+            background-color: rgba(255, 255, 255, 0.1); /* Subtle hover for transparent box */
+        }
+
+        .section-list p strong {
+            color: var(--secondary-color); /* Orange for bold text */
+            font-weight: 700;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .back-button:hover {
+            background-color: #303f9f;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .back-button:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h3 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>TRAINING</h3>
+        <hr>
+        <div class="section-list">
+            <p><strong>August 2023:</strong> Observed and assisted in classrooms to gain hands-on experience with child development, classroom management, and educational strategies at P.E.S.</p>
+            <p><strong>January 2025:</strong> Successfully completed training course on Child protection and Ethical teaching practices at P.E.S.</p>
+        </div>
+        <br>
+        <h3>WORK EXPERIENCE</h3>
+        <hr>
+        <div class="section-list">
+            <p><strong>February 2023-August 2023:</strong> Part-time English teacher at P.E.S.</p>
+            <p><strong>May 2025 - Now:</strong> Brewery Assistant at Fungi Art Co, LTD.</p>
+        </div>
+        <a href="index.html" class="back-button">Back to Resume</a>
+    </div>
+</body>
+</html>

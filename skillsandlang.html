@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mok Samrith Rithisac - Skills & Language</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght=700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables (Consistent with index.html) */
+        :root {
+            --primary-color: #3f51b5; /* A deep blue for accents */
+            --secondary-color: #ff9800; /* An orange for highlights */
+            --text-color: #333; /* Dark gray for main text */
+            --light-text-color: #666; /* Lighter gray for secondary text */
+            --background-light: #f4f7f6; /* Light, clean background */
+            --border-color: #e0e0e0; /* Light gray for borders */
+            --shadow-color: rgba(0, 0, 0, 0.1);
+            --hr-color: #bbb; /* Slightly lighter hr for softer look */
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-light);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px var(--shadow-color);
+            max-width: 800px;
+            width: 100%;
+            box-sizing: border-box;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInSlideUp 1s forwards ease-out;
+        }
+
+        @keyframes fadeInSlideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: var(--hr-color);
+            margin: 20px 0;
+            opacity: 0.7;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 25px;
+            text-align: left;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding-bottom: 5px;
+            animation: textFadeIn 1.5s forwards ease-out;
+        }
+
+        h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 70px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        @keyframes textFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .skills-list p,
+        .language-list p {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            border-left: 3px solid var(--secondary-color);
+            transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+            border-radius: 3px;
+        }
+
+        .skills-list p:hover,
+        .language-list p:hover {
+            transform: translateX(5px);
+            background-color: rgba(var(--primary-color), 0.05);
+        }
+
+        .skills-list p strong,
+        .language-list p strong {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .back-button:hover {
+            background-color: #303f9f;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .back-button:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h3 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>COMPUTER SKILLS</h3>
+        <hr>
+        <div class="skills-list">
+            <p>Microsoft Word, Excel, PowerPoint, Internet, C, C++ (OOP) Programming, HTML, CSS, AI</p>
+        </div>
+
+        <br>
+
+        <h3>LANGUAGE</h3>
+        <hr>
+        <div class="language-list">
+            <p><strong>Khmer:</strong> Mother Tongue</p>
+            <p><strong>English:</strong> Advanced in Writing, Speaking, and Reading</p>
+        </div>
+        <a href="index.html" class="back-button">Back to Resume</a>
+    </div>
+</body>
+</html>

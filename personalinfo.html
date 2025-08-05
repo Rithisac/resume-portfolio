@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mok Samrith Rithisac - Personal Information</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght=700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables (Consistent with index.html) */
+        :root {
+            --primary-color: #3f51b5; /* A deep blue for accents */
+            --secondary-color: #ff9800; /* An orange for highlights */
+            --text-color: #333; /* Dark gray for main text */
+            --light-text-color: #666; /* Lighter gray for secondary text */
+            --background-light: #f4f7f6; /* Light, clean background */
+            --border-color: #e0e0e0; /* Light gray for borders */
+            --shadow-color: rgba(0, 0, 0, 0.1);
+            --hr-color: #bbb; /* Slightly lighter hr for softer look */
+            --personal-bg: #E0BBE4; /* A soft pastel purple from your original */
+            --personal-text: #3F2B96; /* Darker purple for contrast */
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--personal-text);
+            background-color: var(--personal-bg);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px var(--shadow-color);
+            max-width: 800px;
+            width: 100%;
+            box-sizing: border-box;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInSlideUp 1s forwards ease-out;
+            position: relative;
+        }
+
+        @keyframes fadeInSlideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: var(--hr-color);
+            margin: 20px 0;
+            opacity: 0.7;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 25px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: textFadeIn 1.5s forwards ease-out;
+        }
+
+        @keyframes textFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .personal-info-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .info-details {
+            flex: 1;
+        }
+
+        .info-details p {
+            margin-bottom: 10px;
+            padding-left: 15px;
+            border-left: 3px solid var(--secondary-color);
+            transition: transform 0.3s ease-in-out, background-color 0.3s ease-in-out;
+            border-radius: 3px;
+        }
+
+        .info-details p:hover {
+            transform: translateX(5px);
+            background-color: rgba(var(--primary-color), 0.05);
+        }
+
+        .info-details p strong {
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        /* UPDATED: Reduced the size of the portrait */
+        .portrait-container {
+            width: 105px; /* 150px * 0.7 */
+            flex-shrink: 0;
+        }
+
+        .portrait {
+            width: 100%;
+            height: 140px; /* 200px * 0.7 */
+            object-fit: cover;
+            border: 4px solid var(--primary-color);
+            border-radius: 5px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .portrait:hover {
+            transform: scale(1.05);
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .back-button:hover {
+            background-color: #303f9f;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .back-button:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+
+            .personal-info-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            /* UPDATED: Reduced the mobile size as well */
+            .portrait-container {
+                width: 84px; /* 120px * 0.7 */
+                order: -1;
+                margin-bottom: 20px;
+            }
+
+            .portrait {
+                height: 105px; /* 150px * 0.7 */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Personal Information</h1>
+        <hr>
+        <div class="personal-info-grid">
+            <div class="info-details">
+                <p><strong>NAME:</strong> Mok Samrith Rithisac</p>
+                <p><strong>Birthday:</strong> 27 October</p>
+                <p><strong>Place of Birth:</strong> Boeung Keng Kang 1, Khan Chamkar Mon, Phnom Penh.</p>
+                <p><strong>Address:</strong> St.265, Sangkat Teokl’aak3, Khan Toulkok, Phnom Penh.</p>
+                <p><strong>Email Address:</strong> moksamrithrithisac@gmail.com</p>
+                <p><strong>Phone Number:</strong> 096 618 58 78</p>
+            </div>
+            <div class="portrait-container">
+                <img class="portrait" src="../Sacportrait.png" alt="Mok Samrith Rithisac Portrait">
+            </div>
+        </div>
+        <a href="index.html" class="back-button">Back to Resume</a>
+    </div>
+</body>
+</html>

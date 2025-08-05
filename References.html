@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mok Samrith Rithisac - References</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Playfair+Display:wght=700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables (Consistent with index.html) */
+        :root {
+            --primary-color: #3f51b5; /* A deep blue for accents */
+            --secondary-color: #ff9800; /* An orange for highlights */
+            --text-color: #333; /* Dark gray for main text */
+            --light-text-color: #666; /* Lighter gray for secondary text */
+            --background-light: #f4f7f6; /* Light, clean background */
+            --border-color: #e0e0e0; /* Light gray for borders */
+            --shadow-color: rgba(0, 0, 0, 0.1);
+            --hr-color: #bbb; /* Slightly lighter hr for softer look */
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-light);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 40px 50px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px var(--shadow-color);
+            max-width: 900px;
+            width: 100%;
+            box-sizing: border-box;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInSlideUp 1s forwards ease-out;
+        }
+
+        @keyframes fadeInSlideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: var(--hr-color);
+            margin: 20px 0;
+            opacity: 0.7;
+        }
+
+        h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-top: 0;
+            margin-bottom: 25px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding-bottom: 5px;
+            animation: textFadeIn 1.5s forwards ease-out;
+        }
+
+        h3::after {
+            content: '';
+            position: absolute;
+            left: 50%; /* Center the underline */
+            transform: translateX(-50%);
+            bottom: 0;
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        @keyframes textFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .references-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center; /* Center items when they wrap */
+            gap: 30px; /* Space between reference cards */
+            margin-top: 30px;
+        }
+
+        .person-card {
+            background-color: #fdfdfd;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 25px;
+            text-align: center;
+            flex-basis: calc(50% - 30px); /* Two columns with gap */
+            max-width: 400px; /* Max width for each card */
+            box-sizing: border-box;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+
+        .person-card:hover {
+            transform: translateY(-5px); /* Lift effect */
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .person-card img {
+            width: 150px; /* Fixed width for image */
+            height: 180px; /* Fixed height for image */
+            object-fit: cover; /* Ensure image covers the area */
+            border-radius: 5px;
+            border: 3px solid var(--primary-color);
+            margin-bottom: 15px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .person-card img:hover {
+            transform: scale(1.03); /* Slight zoom on image hover */
+        }
+
+        .person-card p {
+            margin-bottom: 5px;
+            line-height: 1.5;
+        }
+
+        .person-card .name {
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        .person-card .role {
+            font-style: italic;
+            color: var(--light-text-color);
+        }
+        .person-card .phone {
+            color: var(--text-color);
+            font-weight: 500;
+        }
+
+
+        .back-button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out, box-shadow 0.3s ease-in-out;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .back-button:hover {
+            background-color: #303f9f;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .back-button:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h3 {
+                font-size: 1.5rem;
+            }
+            .person-card {
+                flex-basis: 100%; /* Stack cards on small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>REFERENCES</h3>
+        <hr>
+        <div class="references-grid">
+            <div class="person-card">
+                <img src="../EnhancedTT.jpg" alt="MR. TES Touch">
+                <p class="name">MR. TES Touch</p>
+                <p class="role">Director of Panhaboth English School</p>
+                <p class="phone">Phone: +855 16 859 170</p>
+            </div>
+            <div class="person-card">
+                <img src="../EnchancedChaya.jpg" alt="MR. MOK Chhaya">
+                <p class="name">MR. MOK Chhaya</p>
+                <p class="role">Khmer Lecturer of Kampong Speu Highschool</p>
+                <p class="phone">Phone: +855 16 872 087</p>
+            </div>
+        </div>
+        <a href="index.html" class="back-button">Back to Resume</a>
+    </div>
+</body>
+</html>
